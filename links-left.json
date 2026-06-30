@@ -54,5 +54,9 @@
   {
     "url": "https://smarttv.atresplayer.com/_pruebas/DEVOPS/RC_PRO/titanos/",
     "title": "pro:titanos"
+  },
+  {
+    "url": "https://smarttv.atresplayer.com/_pruebas/DEVOPS/RC_PRO/vodafone/",
+    "title": "pro:vodafone"
   }
 ]
