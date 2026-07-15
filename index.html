@@ -3,6 +3,23 @@
   <head>
     <meta charset="utf-8" />
     <title>App Selector</title>
+    <script>
+      if (navigator.userAgent.match(/WPE 3PA|OpenMW|PROBAR_MOV_ATP/i)) {
+        var scriptMovistarSDK = document.createElement("script");
+        scriptMovistarSDK.src = "libs/movistar-sdk.js";
+        scriptMovistarSDK.onload = function () {
+          var scriptMovistar = document.createElement("script");
+          scriptMovistar.src = "libs/movistar.js";
+          scriptMovistar.onload = function () {
+            if (typeof initMovistar === "function") {
+              initMovistar();
+            }
+          };
+          document.head.appendChild(scriptMovistar);
+        };
+        document.head.appendChild(scriptMovistarSDK);
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
