@@ -58,5 +58,9 @@
   {
     "url": "https://smarttv.atresplayer.com/_pruebas/DEVOPS/RC_PRO/vodafone/",
     "title": "pro:vodafone"
+  },
+  {
+    "url": "https://smarttv.atresplayer.com/_pruebas/DEVOPS/RC_PRO/legacy/",
+    "title": "pro:legacy"
   }
 ]
